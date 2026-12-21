@@ -6,3 +6,27 @@
 **/DerivedData/
 **/build/
 *.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+timeline.xctimeline
+playground.xcworkspace/
+
+# Swift Package Manager build products
+**/.build/
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
+
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.p8
+*.key

@@ -52,6 +52,7 @@ struct ContentView: View {
                         ) {
                             ForEach(0...100, id:\.self) {
                                 Text($0, format: .percent)
+                                    .foregroundStyle($0 == 0 ? Color.red : .secondary)
                             }
                             
                         }.pickerStyle(.navigationLink)
